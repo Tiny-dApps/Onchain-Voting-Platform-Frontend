@@ -39,7 +39,7 @@ export const networks: Record<NetworkName, NetworkConfig> = {
     chainId: 11155111,
     rpcUrl: 'https://rpc.sepolia.org',
     blockExplorerUrl: 'https://sepolia.etherscan.io',
-    electionFactoryAddress: '0x0000000000000000000000000000000000000000', // Deploy and update
+    electionFactoryAddress: '0xaDCcD27E656654927c293D64646e34893c5dB527',
     nativeCurrency: {
       name: 'Sepolia Ether',
       symbol: 'SEP',

@@ -7,6 +7,8 @@ import { ConnectButton } from '@rainbow-me/rainbowkit';
 import { useNetworkValidation } from '@/hooks/useNetworkValidation';
 import { Link } from 'react-router-dom';
 import { Vote, AlertTriangle } from 'lucide-react';
+import { getActiveNetwork } from '@/config/networks';
+
 
 export function Header() {
   const { isConnected, isCorrectNetwork, networkName } = useNetworkValidation();
@@ -16,7 +18,9 @@ export function Header() {
       <div className="container flex h-16 items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
-          <span className="text-lg font-semibold">Decentralized Elections</span>
+          <span className="text-lg font-semibold break-words max-w-[140px] sm:max-w-none">
+            Decentralized Elections
+          </span>
         </Link>
 
         {/* Right side: Network status + Wallet */}

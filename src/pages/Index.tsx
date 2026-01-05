@@ -18,7 +18,6 @@ const Index = () => {
         {/* Hero section */}
         <div className="text-center mb-16 animate-fade-in">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary border border-border mb-6">
-            <Zap className="h-4 w-4 text-election-yellow" />
             <span className="text-sm font-medium">Decentralized & Transparent</span>
           </div>
 
